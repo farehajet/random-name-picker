@@ -1,2 +1,40 @@
-# random-name-picker
-An interactive JavaScript application that randomly selects a winner from a list of student names, featuring a countdown and reset functionality.
+# Random Name Picker
+
+An interactive Random Name Picker built using HTML, CSS, and JavaScript.
+
+# Features
+
+* Add and manage student names.
+* Randomly select a winner.
+* Countdown before winner selection.
+* Display the selected winner.
+* Reset the selection pool.
+* Interactive user interface.
+
+# Technologies Used
+
+* HTML5
+* CSS3
+* JavaScript
+
+# JavaScript Concepts Practiced
+
+* DOM Manipulation
+* Event Handling
+* Arrays and Array Methods
+* Functions
+* Conditional Statements
+* Spread Operator
+* Random Number Generation
+* setTimeout and Countdown Logic
+
+# About
+
+This project was developed as part of my software development learning journey.
+
+It helped me practice JavaScript logic, work with arrays, handle user interactions, and build an interactive application.
+
+⸻
+
+# Learning, Building, and Improving — One Project at a Time.
+# Fareha Jet

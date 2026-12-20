@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Random Name Picker</title>
+
+    <link rel="stylesheet" href="./style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Heading -->
+        <header class="header">
+            <h1>🎲 Random Name Picker</h1>
+            <p>Select a student fairly with a fun roulette shuffle</p>
+        </header>
+
+        <div class="main-layout">
+
+            <!-- Left Section -->
+            <div class="left-section">
+
+                <!-- Picker Card -->
+                <section class="picker-section">
+
+                    <h3>SELECTED STUDENT</h3>
+
+                    <div class="selected-student" id="selectedStudent">
+                        Ready to pick!
+                    </div>
+
+                    <p class="status" id="status">
+                        Add students to get started
+                    </p>
+
+                    <div class="timer-bar">
+                        <div class="timer-progress" id="timerProgress"></div>
+                    </div>
+
+                    <div class="timer-text" id="timerText">0.0s</div>
+
+                    <button id="pickBtn" class="pick-btn">
+                        ⏵ Pick a Random Student
+                    </button>
+
+                </section>
+
+
+                <!-- Student Pool -->
+                <section class="pool-section">
+
+                    <div class="pool-header">
+
+                        <h2>
+                            Current Pool
+                            <span class="count" id="studentCount">0</span>
+                        </h2>
+
+                        <div class="pool-options">
+
+                            <label class="checkbox-label">
+                                <input
+                                    type="checkbox"
+                                    id="removePicked"
+                                    checked
+                                >
+                                Remove picked (no repeats)
+                            </label>
+
+                            <button id="resetBtn" class="reset-btn">
+                                ↻ Reset Pool
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- Student List -->
+                    <ul class="student-list" id="studentList"></ul>
+
+
+                    <!-- Add Student -->
+                    <div class="add-student">
+
+                        <input
+                            type="text"
+                            id="studentInput"
+                            placeholder="Add a student name..."
+                            maxlength="40">
+                        <button id="addBtn">+ Add</button>
+                    </div>
+
+                    <p class="message" id="message"></p>
+                </section>
+            </div>
+
+            <!-- History Section -->
+            <aside class="history-section">
+
+                <div class="history-header">
+
+                    <h2>History Log</h2>
+
+                    <button id="clearHistoryBtn">
+                        Clear
+                    </button>
+
+                </div>
+
+                <ul class="history-list" id="historyList"></ul>
+
+                <p class="empty-history" id="emptyHistory">
+                    No selections yet
+                </p>
+
+            </aside>
+
+        </div>
+        <footer>
+            Made with ❤️ | Random Name Picker
+        </footer>
+
+    </main>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>

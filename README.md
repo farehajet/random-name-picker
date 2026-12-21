@@ -11,6 +11,10 @@ An interactive Random Name Picker built using HTML, CSS, and JavaScript.
 * Reset the selection pool.
 * Interactive user interface.
 
+# Project Preview
+
+
+
 # Technologies Used
 
 * HTML5

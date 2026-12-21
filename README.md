@@ -13,6 +13,7 @@ An interactive Random Name Picker built using HTML, CSS, and JavaScript.
 
 # Project Preview
 ![Random Name Picker Preview](random-name-picker-preview.jpg/random-name-picker-preview.jpg%201.png)
+![Random Name Picker - Preview 2](random-name-picker-preview.jpg/random-name-picker-preview.jpg%202.png)
 
 
 # Technologies Used
